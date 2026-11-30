@@ -1,0 +1,50 @@
+.header
+{
+    display: flex;
+    border: 2px solid red;
+    padding: 8px;
+    background-color: rgb(215, 4, 4);
+    position:fixed;
+    width: 100%;
+    top: 0%;
+    left: 0%;
+    justify-content: space-evenly;
+}
+footer
+{
+    position: fixed;
+    bottom: 0;
+    background: goldenrod;
+    width: 100%;
+    left: 0;
+    text-align: center;
+}
+body
+{
+    background: linear-gradient(-45deg,purple,yellow,blue,red);
+}
+a
+{
+    text-decoration: none;
+    color: black;
+}
+.cont
+{
+    color: rgb(17, 154, 240);
+}
+.head-child1
+{
+    background-color: aqua;
+}
+.head-child2
+{
+    background-color: aqua;
+}
+.head-child3
+{
+    background-color: aqua;
+}
+.head-child4
+{
+    background-color: aqua;
+}
